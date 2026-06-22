@@ -5,10 +5,10 @@
   "author": { "name": "Jeremy Benaim", "email": "jeremybenaim@gmail.com", "url": "http://jeremybenaim.com/" },
   "repository": {
     "type": "git",
-    "url": "git://github.com/jeremybenaim/passport-500px.git"
+    "url": "https://github.com/jeremybenaim/passport-500px.git"
   },
   "bugs": {
-    "url": "http://github.com/jeremybenaim/passport-500px/issues"
+    "url": "https://github.com/jeremybenaim/passport-500px/issues"
   },
   "main": "./lib/passport-500px",
   "dependencies": {
